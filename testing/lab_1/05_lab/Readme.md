@@ -17,7 +17,7 @@
 ## Результати 
 [![Lab 8 Actions](https://github.com/AniaRozhanska/KN_32_Rozhanska_2025/actions/workflows/python-app.yml/badge.svg)](https://github.com/AniaRozhanska/KN_32_Rozhanska_2025/actions/workflows/python-app.yml)
 
-![](./05_lab/image.png)
+![](image.png)
 
 ---
 ### Висновок:
